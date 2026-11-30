@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "It's innocence when it charms us, ignorance when it doesn't." <br> &emsp;&emsp;&emsp; <i>-by Mignon McLaughlin</i> 
+ 1.  "Those who seek consolation in existing churches often pay for their peace of mind with a tacit agreement to ignore a great deal of what is known about the way the world works." <br> &emsp;&emsp;&emsp; <i>-by Mihaly Csikszentmihalyi</i> 
 
- 2.  "Examine what is said, not him who speaks." <br> &emsp;&emsp;&emsp; <i>-by Arab Proverb</i> 
+ 2.  "There was something awesome in the thought of the solitary mortal standing by the open window and summoning in from the gloom outside the spirits of the nether world." <br> &emsp;&emsp;&emsp; <i>-by Sir Arthur Conan Doyle</i> 
 
- 3.  "The physician can bury his mistakes, but the architect can only advise his client to plant vines - so they should go as far as possible from home to build their first buildings." <br> &emsp;&emsp;&emsp; <i>-by Frank Lloyd Wright</i> 
+ 3.  "A gift - be it a present, a kind word or a job done with care and love - explains itself!... and if receivin' it embarrasses you, it's because your 'thanks box' is warped." <br> &emsp;&emsp;&emsp; <i>-by Alice Childress</i> 
 
- 4.  "I think I should have no other mortal wants, if I could always have plenty of music. It seems to infuse strength into my limbs and ideas into my brain. Life seems to go on without effort, when I am filled with music." <br> &emsp;&emsp;&emsp; <i>-by George Eliot</i> 
+ 4.  "No great deed, private or public, had ever been undertaken in a bliss of certainty." <br> &emsp;&emsp;&emsp; <i>-by Leon Wieseltier</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
