@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Those who seek consolation in existing churches often pay for their peace of mind with a tacit agreement to ignore a great deal of what is known about the way the world works." <br> &emsp;&emsp;&emsp; <i>-by Mihaly Csikszentmihalyi</i> 
+ 1.  "It's okay if you mess up. You should give yourself a break." <br> &emsp;&emsp;&emsp; <i>-by Billy Joel</i> 
 
- 2.  "There was something awesome in the thought of the solitary mortal standing by the open window and summoning in from the gloom outside the spirits of the nether world." <br> &emsp;&emsp;&emsp; <i>-by Sir Arthur Conan Doyle</i> 
+ 2.  "Remember! Things in life will not always run smoothly. Sometimes we will be rising toward the heights - then all will seem to reverse itself and start downward. The great fact to remember is that the trend of civilization itself is forever upward, that a line drawn through the middle of the peaks and the valleys of the centuries always has an upward trend." <br> &emsp;&emsp;&emsp; <i>-by Endicott Peabody</i> 
 
- 3.  "A gift - be it a present, a kind word or a job done with care and love - explains itself!... and if receivin' it embarrasses you, it's because your 'thanks box' is warped." <br> &emsp;&emsp;&emsp; <i>-by Alice Childress</i> 
+ 3.  "The secret of a good life is to have the right loyalties and hold them in the right scale of values." <br> &emsp;&emsp;&emsp; <i>-by Norman Thomas</i> 
 
- 4.  "No great deed, private or public, had ever been undertaken in a bliss of certainty." <br> &emsp;&emsp;&emsp; <i>-by Leon Wieseltier</i> 
+ 4.  "The probability that we may fail in the struggle ought not to deter us from the support of a cause we believe to be just." <br> &emsp;&emsp;&emsp; <i>-by Abraham Lincoln</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
