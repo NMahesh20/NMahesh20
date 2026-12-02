@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "It's okay if you mess up. You should give yourself a break." <br> &emsp;&emsp;&emsp; <i>-by Billy Joel</i> 
+ 1.  "If you don't make mistakes, you're not working on hard enough problems. And that's a big mistake." <br> &emsp;&emsp;&emsp; <i>-by Frank Wilczek</i> 
 
- 2.  "Remember! Things in life will not always run smoothly. Sometimes we will be rising toward the heights - then all will seem to reverse itself and start downward. The great fact to remember is that the trend of civilization itself is forever upward, that a line drawn through the middle of the peaks and the valleys of the centuries always has an upward trend." <br> &emsp;&emsp;&emsp; <i>-by Endicott Peabody</i> 
+ 2.  "Sow good services; sweet remembrances will grow them." <br> &emsp;&emsp;&emsp; <i>-by Madame de Stael</i> 
 
- 3.  "The secret of a good life is to have the right loyalties and hold them in the right scale of values." <br> &emsp;&emsp;&emsp; <i>-by Norman Thomas</i> 
+ 3.  "Use what talents you possess: the woods would be very silent if no birds sang there except those that sang best." <br> &emsp;&emsp;&emsp; <i>-by Unknown</i> 
 
- 4.  "The probability that we may fail in the struggle ought not to deter us from the support of a cause we believe to be just." <br> &emsp;&emsp;&emsp; <i>-by Abraham Lincoln</i> 
+ 4.  "Rest satisfied with doing well, and leave others to talk of you as they please." <br> &emsp;&emsp;&emsp; <i>-by Pythagoras</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
