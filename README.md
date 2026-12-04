@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "If you don't make mistakes, you're not working on hard enough problems. And that's a big mistake." <br> &emsp;&emsp;&emsp; <i>-by Frank Wilczek</i> 
+ 1.  "Kindred spirits are not so scarce as I used to think. It's splendid to find out there are so many of them in the world." <br> &emsp;&emsp;&emsp; <i>-by L. M. Montgomery</i> 
 
- 2.  "Sow good services; sweet remembrances will grow them." <br> &emsp;&emsp;&emsp; <i>-by Madame de Stael</i> 
+ 2.  "Learning to live in the present moment is part of the path of joy." <br> &emsp;&emsp;&emsp; <i>-by Sarah Ban Breathnach</i> 
 
- 3.  "Use what talents you possess: the woods would be very silent if no birds sang there except those that sang best." <br> &emsp;&emsp;&emsp; <i>-by Unknown</i> 
+ 3.  "You can be pleased with nothing when you are not pleased with yourself." <br> &emsp;&emsp;&emsp; <i>-by Lady Mary Wortley Montagu</i> 
 
- 4.  "Rest satisfied with doing well, and leave others to talk of you as they please." <br> &emsp;&emsp;&emsp; <i>-by Pythagoras</i> 
+ 4.  "Life is consciousness." <br> &emsp;&emsp;&emsp; <i>-by Emmet Fox</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
