@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "We all flow from one fountain Soul. All are expressions of one Love. God does not appear, and flow out, only from narrow chinks and round bored wells here and there in favored races and places, but He flows in grand undivided currents, shoreless and boundless over creeds and forms and all kinds of civilizations and peoples and beasts, saturating all and fountainizing all." <br> &emsp;&emsp;&emsp; <i>-by John Muir</i> 
+ 1.  "When a miracle happens, even if not to you, its nature is to naturally expand. You can almost feel the warmth on your face." <br> &emsp;&emsp;&emsp; <i>-by Hugh Elliott</i> 
 
- 2.  "We can be sure that the greatest hope for maintaining equilibrium in the face of any situation rests within ourselves." <br> &emsp;&emsp;&emsp; <i>-by Francis J. Braceland</i> 
+ 2.  "Don't simply retire from something; have something to retire to." <br> &emsp;&emsp;&emsp; <i>-by Harry Emerson Fosdick</i> 
 
- 3.  "We must get beyond textbooks, go out into the bypaths... and tell the world the glories of our journey." <br> &emsp;&emsp;&emsp; <i>-by John Hope Franklin</i> 
+ 3.  "Employ thy time well, if thou meanest to get leisure." <br> &emsp;&emsp;&emsp; <i>-by Benjamin Franklin</i> 
 
- 4.  "The first precept was never to accept a thing as true until I knew it as such without a single doubt." <br> &emsp;&emsp;&emsp; <i>-by Rene Descartes</i> 
+ 4.  "When you hire people that are smarter than you are, you prove you are smarter than they are." <br> &emsp;&emsp;&emsp; <i>-by R. H. Grant</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
