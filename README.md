@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "America, we are better than these last eight years. We are a better country than this." <br> &emsp;&emsp;&emsp; <i>-by Barack Obama</i> 
+ 1.  "The purpose of life is to live it, to taste experience to the utmost, to reach out eagerly and without fear for newer and richer experience." <br> &emsp;&emsp;&emsp; <i>-by Eleanor Roosevelt</i> 
 
- 2.  "Sometimes being a good friend means being harsh." <br> &emsp;&emsp;&emsp; <i>-by Takayuki Ikkaku, Arisa Hosaka and Toshihiro Kawabata</i> 
+ 2.  "On a lazy Saturday morning when you're lying in bed, drifting in and out of sleep, there is a space where fantasy and reality become one. Are you awake, or are you dreaming? You see people and things; some are familiar; some are strange. You talk, you feel, but you move without walking; you fly without wings. Your mind and your body exist, but on separate planes. Time stands still. For me, this is the feeling I have when ideas come." <br> &emsp;&emsp;&emsp; <i>-by Lynn Johnston</i> 
 
- 3.  "Energy is the essence of life. Every day you decide how you're going to use it by knowing what you want and what it takes to reach that goal, and by maintaining focus." <br> &emsp;&emsp;&emsp; <i>-by Oprah Winfrey</i> 
+ 3.  "It's just human. We all have the jungle inside of us. We all have wants and needs and desires, strange as they may seem. If you stop to think about it, we're all pretty creative, cooking up all these fantasies. it's like a kind of poetry." <br> &emsp;&emsp;&emsp; <i>-by Diane Frolov and Andrew Schneider</i> 
 
- 4.  "The body is an instrument, the mind its function, the witness and reward of its operation." <br> &emsp;&emsp;&emsp; <i>-by George Santayana</i> 
+ 4.  "Fear not those who argue but those who dodge." <br> &emsp;&emsp;&emsp; <i>-by Marie Ebner von Eschenbach</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
