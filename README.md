@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "The purpose of life is to live it, to taste experience to the utmost, to reach out eagerly and without fear for newer and richer experience." <br> &emsp;&emsp;&emsp; <i>-by Eleanor Roosevelt</i> 
+ 1.  "I hate to hear you talking so like a fine gentleman, and as if women were all fine ladies, instead of rational creatures." <br> &emsp;&emsp;&emsp; <i>-by Jane Austen</i> 
 
- 2.  "On a lazy Saturday morning when you're lying in bed, drifting in and out of sleep, there is a space where fantasy and reality become one. Are you awake, or are you dreaming? You see people and things; some are familiar; some are strange. You talk, you feel, but you move without walking; you fly without wings. Your mind and your body exist, but on separate planes. Time stands still. For me, this is the feeling I have when ideas come." <br> &emsp;&emsp;&emsp; <i>-by Lynn Johnston</i> 
+ 2.  "Aspiring to a small business that does what it does very well is a noble pursuit." <br> &emsp;&emsp;&emsp; <i>-by Narenda Rocherolle</i> 
 
- 3.  "It's just human. We all have the jungle inside of us. We all have wants and needs and desires, strange as they may seem. If you stop to think about it, we're all pretty creative, cooking up all these fantasies. it's like a kind of poetry." <br> &emsp;&emsp;&emsp; <i>-by Diane Frolov and Andrew Schneider</i> 
+ 3.  "If you find serenity and happiness, some people may be jealous. Be happy anyway." <br> &emsp;&emsp;&emsp; <i>-by Mother Teresa</i> 
 
- 4.  "Fear not those who argue but those who dodge." <br> &emsp;&emsp;&emsp; <i>-by Marie Ebner von Eschenbach</i> 
+ 4.  "Desire, ask, believe, receive." <br> &emsp;&emsp;&emsp; <i>-by Stella Terrill Mann</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
