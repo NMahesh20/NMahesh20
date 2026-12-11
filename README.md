@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "I hate to hear you talking so like a fine gentleman, and as if women were all fine ladies, instead of rational creatures." <br> &emsp;&emsp;&emsp; <i>-by Jane Austen</i> 
+ 1.  "Remember that it is nothing to do your duty, that is demanded of you and is no more meritorious than to wash your hands when they are dirty; the only thing that counts is the love of duty; when love and duty are one, then grace is in you and you will enjoy a happiness which passes all understanding." <br> &emsp;&emsp;&emsp; <i>-by W. Somerset Maugham</i> 
 
- 2.  "Aspiring to a small business that does what it does very well is a noble pursuit." <br> &emsp;&emsp;&emsp; <i>-by Narenda Rocherolle</i> 
+ 2.  "If we have the opportunity to be generous with our hearts, ourselves, we have no idea of the depth and breadth of love's reach." <br> &emsp;&emsp;&emsp; <i>-by Margaret Cho</i> 
 
- 3.  "If you find serenity and happiness, some people may be jealous. Be happy anyway." <br> &emsp;&emsp;&emsp; <i>-by Mother Teresa</i> 
+ 3.  "Every moment of one's existence one is growing into more or retreating into less." <br> &emsp;&emsp;&emsp; <i>-by Norman Mailer</i> 
 
- 4.  "Desire, ask, believe, receive." <br> &emsp;&emsp;&emsp; <i>-by Stella Terrill Mann</i> 
+ 4.  "Not wanting to die was another universal constant, it seemed." <br> &emsp;&emsp;&emsp; <i>-by Robert J. Sawyer</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
