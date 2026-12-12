@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Remember that it is nothing to do your duty, that is demanded of you and is no more meritorious than to wash your hands when they are dirty; the only thing that counts is the love of duty; when love and duty are one, then grace is in you and you will enjoy a happiness which passes all understanding." <br> &emsp;&emsp;&emsp; <i>-by W. Somerset Maugham</i> 
+ 1.  "It is the caring and sharing that count—love is not prevented by the things and the time that you haven’t shared." <br> &emsp;&emsp;&emsp; <i>-by Claudia Jewett Jarrett</i> 
 
- 2.  "If we have the opportunity to be generous with our hearts, ourselves, we have no idea of the depth and breadth of love's reach." <br> &emsp;&emsp;&emsp; <i>-by Margaret Cho</i> 
+ 2.  "My bounce-around life had taught me that dreams were dangerous things - they look solid in your mind, but you just try to reach for them. It's like gathering clouds." <br> &emsp;&emsp;&emsp; <i>-by Kirby Larson</i> 
 
- 3.  "Every moment of one's existence one is growing into more or retreating into less." <br> &emsp;&emsp;&emsp; <i>-by Norman Mailer</i> 
+ 3.  "We are told that talent creates its own opportunities. But it sometimes seems that intense desire creates not only its own opportunities, but its own talents." <br> &emsp;&emsp;&emsp; <i>-by Eric Hoffer</i> 
 
- 4.  "Not wanting to die was another universal constant, it seemed." <br> &emsp;&emsp;&emsp; <i>-by Robert J. Sawyer</i> 
+ 4.  "Each success only buys an admission ticket to a more difficult problem." <br> &emsp;&emsp;&emsp; <i>-by Henry Kissinger</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
