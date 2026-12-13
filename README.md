@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "It is the caring and sharing that count—love is not prevented by the things and the time that you haven’t shared." <br> &emsp;&emsp;&emsp; <i>-by Claudia Jewett Jarrett</i> 
+ 1.  "Acting like someone you're not is exactly what it takes to realize you're capable of more than you ever knew." <br> &emsp;&emsp;&emsp; <i>-by Rob Sheridan</i> 
 
- 2.  "My bounce-around life had taught me that dreams were dangerous things - they look solid in your mind, but you just try to reach for them. It's like gathering clouds." <br> &emsp;&emsp;&emsp; <i>-by Kirby Larson</i> 
+ 2.  "I have come to realize that all my trouble with living has come from fear and smallness within me." <br> &emsp;&emsp;&emsp; <i>-by Angela L. Wozniak</i> 
 
- 3.  "We are told that talent creates its own opportunities. But it sometimes seems that intense desire creates not only its own opportunities, but its own talents." <br> &emsp;&emsp;&emsp; <i>-by Eric Hoffer</i> 
+ 3.  "The art of war is simple enough. Find out where your enemy is. Get at him as soon as you can. Strike him as hard as you can, and keep moving on." <br> &emsp;&emsp;&emsp; <i>-by Ulysses S. Grant</i> 
 
- 4.  "Each success only buys an admission ticket to a more difficult problem." <br> &emsp;&emsp;&emsp; <i>-by Henry Kissinger</i> 
+ 4.  "Ask advice only of your equals." <br> &emsp;&emsp;&emsp; <i>-by Danish Proverb</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
