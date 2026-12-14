@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Acting like someone you're not is exactly what it takes to realize you're capable of more than you ever knew." <br> &emsp;&emsp;&emsp; <i>-by Rob Sheridan</i> 
+ 1.  "It's about what YOU are going to do with the short time you have left on this earth." <br> &emsp;&emsp;&emsp; <i>-by Hugh Macleod</i> 
 
- 2.  "I have come to realize that all my trouble with living has come from fear and smallness within me." <br> &emsp;&emsp;&emsp; <i>-by Angela L. Wozniak</i> 
+ 2.  "How we remember, what we remember and why we remember form the most personal map of our individuality." <br> &emsp;&emsp;&emsp; <i>-by Christina Baldwin</i> 
 
- 3.  "The art of war is simple enough. Find out where your enemy is. Get at him as soon as you can. Strike him as hard as you can, and keep moving on." <br> &emsp;&emsp;&emsp; <i>-by Ulysses S. Grant</i> 
+ 3.  "You've got to be original, because if you're like someone else, what do they need you for?" <br> &emsp;&emsp;&emsp; <i>-by Bernadette Peters</i> 
 
- 4.  "Ask advice only of your equals." <br> &emsp;&emsp;&emsp; <i>-by Danish Proverb</i> 
+ 4.  "His mother had often said, When you choose an action, you choose the consequences of that action. She had emphasized the corollary of this axiom even more vehemently: when you desired a consequence you had damned well better take the action that would create it." <br> &emsp;&emsp;&emsp; <i>-by Lois McMaster Bujold</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
