@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "It's about what YOU are going to do with the short time you have left on this earth." <br> &emsp;&emsp;&emsp; <i>-by Hugh Macleod</i> 
+ 1.  "I'm the least confident person in so many ways. But I believed that if somebody gave me the chance to tell a story, I would tell a story [well enough] that the person who gave me the chance would get their money back." <br> &emsp;&emsp;&emsp; <i>-by Joss Whedon</i> 
 
- 2.  "How we remember, what we remember and why we remember form the most personal map of our individuality." <br> &emsp;&emsp;&emsp; <i>-by Christina Baldwin</i> 
+ 2.  "A certain amount of opposition is a great help to a man; it is what he wants and must have to be good for anything. Hardship and opposition are the native soil of manhood and self-reliance." <br> &emsp;&emsp;&emsp; <i>-by John Neal</i> 
 
- 3.  "You've got to be original, because if you're like someone else, what do they need you for?" <br> &emsp;&emsp;&emsp; <i>-by Bernadette Peters</i> 
+ 3.  "Woe be to him that reads but one book." <br> &emsp;&emsp;&emsp; <i>-by George Herbert</i> 
 
- 4.  "His mother had often said, When you choose an action, you choose the consequences of that action. She had emphasized the corollary of this axiom even more vehemently: when you desired a consequence you had damned well better take the action that would create it." <br> &emsp;&emsp;&emsp; <i>-by Lois McMaster Bujold</i> 
+ 4.  "Competition is a painful thing, but it produces great results." <br> &emsp;&emsp;&emsp; <i>-by Jerry Flint</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
