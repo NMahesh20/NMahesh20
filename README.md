@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "I'm the least confident person in so many ways. But I believed that if somebody gave me the chance to tell a story, I would tell a story [well enough] that the person who gave me the chance would get their money back." <br> &emsp;&emsp;&emsp; <i>-by Joss Whedon</i> 
+ 1.  "You would not think that birds who have no brain at all could become so friendly. I swear some of them are more intelligent than many humans, but that says more about our fellow beings than it does about the birds." <br> &emsp;&emsp;&emsp; <i>-by Elizabeth Aston</i> 
 
- 2.  "A certain amount of opposition is a great help to a man; it is what he wants and must have to be good for anything. Hardship and opposition are the native soil of manhood and self-reliance." <br> &emsp;&emsp;&emsp; <i>-by John Neal</i> 
+ 2.  "Love is that splendid triggering of human vitality... the supreme activity which nature affords anyone for going out of himself toward someone else." <br> &emsp;&emsp;&emsp; <i>-by Jose Ortega y Gasset</i> 
 
- 3.  "Woe be to him that reads but one book." <br> &emsp;&emsp;&emsp; <i>-by George Herbert</i> 
+ 3.  "Don't stay long when the husband is not at home." <br> &emsp;&emsp;&emsp; <i>-by Japanese Proverb</i> 
 
- 4.  "Competition is a painful thing, but it produces great results." <br> &emsp;&emsp;&emsp; <i>-by Jerry Flint</i> 
+ 4.  "Oppression can only survive through silence." <br> &emsp;&emsp;&emsp; <i>-by Carmen de Monteflores</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
