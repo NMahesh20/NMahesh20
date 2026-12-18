@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "You would not think that birds who have no brain at all could become so friendly. I swear some of them are more intelligent than many humans, but that says more about our fellow beings than it does about the birds." <br> &emsp;&emsp;&emsp; <i>-by Elizabeth Aston</i> 
+ 1.  "Few things are more distracting than the cruel stories we tell ourselves." <br> &emsp;&emsp;&emsp; <i>-by Ryder Carroll</i> 
 
- 2.  "Love is that splendid triggering of human vitality... the supreme activity which nature affords anyone for going out of himself toward someone else." <br> &emsp;&emsp;&emsp; <i>-by Jose Ortega y Gasset</i> 
+ 2.  "If suffer we must, let's suffer on the heights." <br> &emsp;&emsp;&emsp; <i>-by Victor Hugo</i> 
 
- 3.  "Don't stay long when the husband is not at home." <br> &emsp;&emsp;&emsp; <i>-by Japanese Proverb</i> 
+ 3.  "Before we set our hearts too much upon anything, let us examine how happy those are who already possess it." <br> &emsp;&emsp;&emsp; <i>-by Francois de La Rochefoucauld</i> 
 
- 4.  "Oppression can only survive through silence." <br> &emsp;&emsp;&emsp; <i>-by Carmen de Monteflores</i> 
+ 4.  "Make money your god and it will plague you like the devil." <br> &emsp;&emsp;&emsp; <i>-by Henry Fielding</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
