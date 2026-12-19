@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Few things are more distracting than the cruel stories we tell ourselves." <br> &emsp;&emsp;&emsp; <i>-by Ryder Carroll</i> 
+ 1.  "Take the attitude of a student, never be too big to ask questions, never know too much to learn something new." <br> &emsp;&emsp;&emsp; <i>-by Og Mandino</i> 
 
- 2.  "If suffer we must, let's suffer on the heights." <br> &emsp;&emsp;&emsp; <i>-by Victor Hugo</i> 
+ 2.  "Age is…wisdom, if one has lived one's life properly." <br> &emsp;&emsp;&emsp; <i>-by Miriam Makeba</i> 
 
- 3.  "Before we set our hearts too much upon anything, let us examine how happy those are who already possess it." <br> &emsp;&emsp;&emsp; <i>-by Francois de La Rochefoucauld</i> 
+ 3.  "Of one thing I am certain, the body is not the measure of healing - peace is the measure." <br> &emsp;&emsp;&emsp; <i>-by George Melton</i> 
 
- 4.  "Make money your god and it will plague you like the devil." <br> &emsp;&emsp;&emsp; <i>-by Henry Fielding</i> 
+ 4.  "Experience teaches slowly and at the cost of mistakes." <br> &emsp;&emsp;&emsp; <i>-by James A. Froude</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
