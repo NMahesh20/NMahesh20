@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Take the attitude of a student, never be too big to ask questions, never know too much to learn something new." <br> &emsp;&emsp;&emsp; <i>-by Og Mandino</i> 
+ 1.  "The nature of hate is mysterious. It can gnaw at the heart for an eon, then depart when one expected it to remain as immobile as a mountain. But even mountains erode." <br> &emsp;&emsp;&emsp; <i>-by Silvia Moreno-Garcia</i> 
 
- 2.  "Age is…wisdom, if one has lived one's life properly." <br> &emsp;&emsp;&emsp; <i>-by Miriam Makeba</i> 
+ 2.  "Facts are stubborn things; and whatever may be our wishes, our inclinations, or the dictates of our passion, they cannot alter the state of facts and evidence." <br> &emsp;&emsp;&emsp; <i>-by John Adams</i> 
 
- 3.  "Of one thing I am certain, the body is not the measure of healing - peace is the measure." <br> &emsp;&emsp;&emsp; <i>-by George Melton</i> 
+ 3.  "Be honorable yourself if you wish to associate with honorable people." <br> &emsp;&emsp;&emsp; <i>-by Welsh Proverb</i> 
 
- 4.  "Experience teaches slowly and at the cost of mistakes." <br> &emsp;&emsp;&emsp; <i>-by James A. Froude</i> 
+ 4.  "Age does not protect you from love. But love, to some extent, protects you from age." <br> &emsp;&emsp;&emsp; <i>-by Jeanne Moreau</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
