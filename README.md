@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "The nature of hate is mysterious. It can gnaw at the heart for an eon, then depart when one expected it to remain as immobile as a mountain. But even mountains erode." <br> &emsp;&emsp;&emsp; <i>-by Silvia Moreno-Garcia</i> 
+ 1.  "Every individual matters. Every individual has a role to play. Every individual makes a difference." <br> &emsp;&emsp;&emsp; <i>-by Jane Goodall</i> 
 
- 2.  "Facts are stubborn things; and whatever may be our wishes, our inclinations, or the dictates of our passion, they cannot alter the state of facts and evidence." <br> &emsp;&emsp;&emsp; <i>-by John Adams</i> 
+ 2.  "It doesn't matter if people are interested. It's about you taking your stuff and shouting out into the void." <br> &emsp;&emsp;&emsp; <i>-by Jadelr and Cristina Cordova</i> 
 
- 3.  "Be honorable yourself if you wish to associate with honorable people." <br> &emsp;&emsp;&emsp; <i>-by Welsh Proverb</i> 
+ 3.  "Be faithful to that which exists nowhere but in yourself - and thus make yourself indispensable." <br> &emsp;&emsp;&emsp; <i>-by Andre Gide</i> 
 
- 4.  "Age does not protect you from love. But love, to some extent, protects you from age." <br> &emsp;&emsp;&emsp; <i>-by Jeanne Moreau</i> 
+ 4.  "I have never been hurt by anything I didn't say." <br> &emsp;&emsp;&emsp; <i>-by Calvin Coolidge</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
