@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Every individual matters. Every individual has a role to play. Every individual makes a difference." <br> &emsp;&emsp;&emsp; <i>-by Jane Goodall</i> 
+ 1.  "I shall not pretend that I do not prefer to have people adore me rather than revile me, but I have always found that it was far easier for me to suffer the disapprobation of others than to amend my behaviour in order to find favour with them." <br> &emsp;&emsp;&emsp; <i>-by Kathryn L. Nelson</i> 
 
- 2.  "It doesn't matter if people are interested. It's about you taking your stuff and shouting out into the void." <br> &emsp;&emsp;&emsp; <i>-by Jadelr and Cristina Cordova</i> 
+ 2.  "Throw out an alarming alarm clock. If the ring is loud and strident, you're waking up to instant stress. You shouldn't be bullied out of bed, just reminded that it's time to start your day." <br> &emsp;&emsp;&emsp; <i>-by Sharon Gold</i> 
 
- 3.  "Be faithful to that which exists nowhere but in yourself - and thus make yourself indispensable." <br> &emsp;&emsp;&emsp; <i>-by Andre Gide</i> 
+ 3.  "Call no man foe, but never love a stranger." <br> &emsp;&emsp;&emsp; <i>-by Stella Benson</i> 
 
- 4.  "I have never been hurt by anything I didn't say." <br> &emsp;&emsp;&emsp; <i>-by Calvin Coolidge</i> 
+ 4.  "Creativity represents a miraculous coming together of the uninhibited energy of the child with its apparent opposite and enemy, the sense of order imposed on the disciplined adult intelligence." <br> &emsp;&emsp;&emsp; <i>-by Norman Podhoretz</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
