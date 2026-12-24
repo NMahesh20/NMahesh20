@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "The most difficult part of writing a book is not devising a plot which will captivate the reader. It's not developing characters the reader will have strong feelings for or against. It is not finding a setting which will take the reader to a place he or she as never been. It is not the research, whether in fiction or non-fiction. The most difficult task facing a writer is to find the voice in which to tell the story." <br> &emsp;&emsp;&emsp; <i>-by Randy Pausch</i> 
+ 1.  "We are who people think we are." <br> &emsp;&emsp;&emsp; <i>-by David Foster</i> 
 
- 2.  "I feel very strongly that change is good because it stirs up the system." <br> &emsp;&emsp;&emsp; <i>-by Ann Richards</i> 
+ 2.  "You may delay, but time will not." <br> &emsp;&emsp;&emsp; <i>-by Benjamin Franklin</i> 
 
- 3.  "Diplomacy is the art of knowing what not to say." <br> &emsp;&emsp;&emsp; <i>-by Matthew Trump</i> 
+ 3.  "I am a Conservative to preserve all that is good in our constitution, a Radical to remove all that is bad. I seek to preserve property and to respect order, and I equally decry the appeal to the passions of the many or the prejudices of the few." <br> &emsp;&emsp;&emsp; <i>-by Benjamin Disraeli</i> 
 
- 4.  "We only do well the things we like doing." <br> &emsp;&emsp;&emsp; <i>-by Colette</i> 
+ 4.  "[Water is] the only drink for a wise man." <br> &emsp;&emsp;&emsp; <i>-by Henry David Thoreau</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
