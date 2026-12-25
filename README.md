@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "We are who people think we are." <br> &emsp;&emsp;&emsp; <i>-by David Foster</i> 
+ 1.  "The need of man to wholly realize himself is the only fixed star." <br> &emsp;&emsp;&emsp; <i>-by Arthur Miller</i> 
 
- 2.  "You may delay, but time will not." <br> &emsp;&emsp;&emsp; <i>-by Benjamin Franklin</i> 
+ 2.  "If you're trying to take a roomful of people by surprise, it's a lot easier to hit your targets if you don't yell going through the door." <br> &emsp;&emsp;&emsp; <i>-by Lois McMaster Bujold</i> 
 
- 3.  "I am a Conservative to preserve all that is good in our constitution, a Radical to remove all that is bad. I seek to preserve property and to respect order, and I equally decry the appeal to the passions of the many or the prejudices of the few." <br> &emsp;&emsp;&emsp; <i>-by Benjamin Disraeli</i> 
+ 3.  "Genius hath electric power which earth can never tame." <br> &emsp;&emsp;&emsp; <i>-by Lydia M. Child</i> 
 
- 4.  "[Water is] the only drink for a wise man." <br> &emsp;&emsp;&emsp; <i>-by Henry David Thoreau</i> 
+ 4.  "The great thing in this world is not so much where you stand, as in what direction you are moving." <br> &emsp;&emsp;&emsp; <i>-by Oliver Wendell Holmes</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
