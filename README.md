@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "The need of man to wholly realize himself is the only fixed star." <br> &emsp;&emsp;&emsp; <i>-by Arthur Miller</i> 
+ 1.  "To be always fortunate, and to pass through life with a soul that has never known sorrow, is to be ignorant of one half of nature." <br> &emsp;&emsp;&emsp; <i>-by Seneca</i> 
 
- 2.  "If you're trying to take a roomful of people by surprise, it's a lot easier to hit your targets if you don't yell going through the door." <br> &emsp;&emsp;&emsp; <i>-by Lois McMaster Bujold</i> 
+ 2.  "Fight for your opinions, but do not believe that they contain the whole truth, or the only truth." <br> &emsp;&emsp;&emsp; <i>-by Charles A. Dana</i> 
 
- 3.  "Genius hath electric power which earth can never tame." <br> &emsp;&emsp;&emsp; <i>-by Lydia M. Child</i> 
+ 3.  "Trust men and they will be true to you; treat them greatly, and they will show themselves great." <br> &emsp;&emsp;&emsp; <i>-by Ralph Waldo Emerson</i> 
 
- 4.  "The great thing in this world is not so much where you stand, as in what direction you are moving." <br> &emsp;&emsp;&emsp; <i>-by Oliver Wendell Holmes</i> 
+ 4.  "The heart has its reasons which reason knows nothing of." <br> &emsp;&emsp;&emsp; <i>-by Blaise Pascal</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
