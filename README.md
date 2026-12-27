@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "To be always fortunate, and to pass through life with a soul that has never known sorrow, is to be ignorant of one half of nature." <br> &emsp;&emsp;&emsp; <i>-by Seneca</i> 
+ 1.  "The Past is to be respected and acknoledged, but not to be worshiped. It is our future in which we will find our greatness." <br> &emsp;&emsp;&emsp; <i>-by Pierre Trudeau</i> 
 
- 2.  "Fight for your opinions, but do not believe that they contain the whole truth, or the only truth." <br> &emsp;&emsp;&emsp; <i>-by Charles A. Dana</i> 
+ 2.  "Be rich to yourself and poor to your friends." <br> &emsp;&emsp;&emsp; <i>-by Juvenal</i> 
 
- 3.  "Trust men and they will be true to you; treat them greatly, and they will show themselves great." <br> &emsp;&emsp;&emsp; <i>-by Ralph Waldo Emerson</i> 
+ 3.  "Do not think of knocking out another person's brains because he differs in opinion from you. It would be as rational to knock yourself on the head because you differ from yourself ten years ago." <br> &emsp;&emsp;&emsp; <i>-by Horace Mann</i> 
 
- 4.  "The heart has its reasons which reason knows nothing of." <br> &emsp;&emsp;&emsp; <i>-by Blaise Pascal</i> 
+ 4.  "Go after a man's weakness, and never, ever, threaten unless you're going to follow through, because if you don't, the next time you won't be taken seriously." <br> &emsp;&emsp;&emsp; <i>-by Roy M. Cohn</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
