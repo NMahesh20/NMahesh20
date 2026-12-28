@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "The Past is to be respected and acknoledged, but not to be worshiped. It is our future in which we will find our greatness." <br> &emsp;&emsp;&emsp; <i>-by Pierre Trudeau</i> 
+ 1.  "The secret to success in life is known only to those who have not succeeded." <br> &emsp;&emsp;&emsp; <i>-by John Churton Collins</i> 
 
- 2.  "Be rich to yourself and poor to your friends." <br> &emsp;&emsp;&emsp; <i>-by Juvenal</i> 
+ 2.  "The creation of art is not the fulfillment of a need but the creation of a need. The world never needed Beethoven's Fifth Symphony until he created it. Now we could not live without it." <br> &emsp;&emsp;&emsp; <i>-by Louis I Kahn</i> 
 
- 3.  "Do not think of knocking out another person's brains because he differs in opinion from you. It would be as rational to knock yourself on the head because you differ from yourself ten years ago." <br> &emsp;&emsp;&emsp; <i>-by Horace Mann</i> 
+ 3.  "No matter how old you are, there's always something good to look forward to." <br> &emsp;&emsp;&emsp; <i>-by Lynn Johnston</i> 
 
- 4.  "Go after a man's weakness, and never, ever, threaten unless you're going to follow through, because if you don't, the next time you won't be taken seriously." <br> &emsp;&emsp;&emsp; <i>-by Roy M. Cohn</i> 
+ 4.  "Change has a considerable psychological impact on the human mind. To the fearful it is threatening because it means that things may get worse. To the hopeful it is encouraging because things may get better. To the confident it is inspiring because the challenge exists to make things better." <br> &emsp;&emsp;&emsp; <i>-by King Whitney Jr.</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
