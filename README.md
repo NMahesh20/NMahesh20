@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "The secret to success in life is known only to those who have not succeeded." <br> &emsp;&emsp;&emsp; <i>-by John Churton Collins</i> 
+ 1.  "Your child can’t hurt you if you don’t accept the hurt. Let it go." <br> &emsp;&emsp;&emsp; <i>-by Julie A., M.A. Ross and Judy Corcoran</i> 
 
- 2.  "The creation of art is not the fulfillment of a need but the creation of a need. The world never needed Beethoven's Fifth Symphony until he created it. Now we could not live without it." <br> &emsp;&emsp;&emsp; <i>-by Louis I Kahn</i> 
+ 2.  "Turns out if you never lie, there's always someone mad at you." <br> &emsp;&emsp;&emsp; <i>-by Scott Westerfeld</i> 
 
- 3.  "No matter how old you are, there's always something good to look forward to." <br> &emsp;&emsp;&emsp; <i>-by Lynn Johnston</i> 
+ 3.  "Observe Everything. / Communicate Well. / Draw, Draw, Draw." <br> &emsp;&emsp;&emsp; <i>-by Frank Thomas</i> 
 
- 4.  "Change has a considerable psychological impact on the human mind. To the fearful it is threatening because it means that things may get worse. To the hopeful it is encouraging because things may get better. To the confident it is inspiring because the challenge exists to make things better." <br> &emsp;&emsp;&emsp; <i>-by King Whitney Jr.</i> 
+ 4.  "Be discreet in all things, and so render it unnecessary to be mysterious about any." <br> &emsp;&emsp;&emsp; <i>-by Arthur Wellesley</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
