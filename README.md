@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "Your child can’t hurt you if you don’t accept the hurt. Let it go." <br> &emsp;&emsp;&emsp; <i>-by Julie A., M.A. Ross and Judy Corcoran</i> 
+ 1.  "The fact is, the old clich%uFFFDs work for us in abstract terms, but they never work out in real life quite the same way. Life is messy; clich%uFFFDs are clean and tidy." <br> &emsp;&emsp;&emsp; <i>-by Hugh Macleod</i> 
 
- 2.  "Turns out if you never lie, there's always someone mad at you." <br> &emsp;&emsp;&emsp; <i>-by Scott Westerfeld</i> 
+ 2.  "The mellow sweetness of pumpkin pie off a prison spoon is something you will never forget." <br> &emsp;&emsp;&emsp; <i>-by Mitchell Burgess</i> 
 
- 3.  "Observe Everything. / Communicate Well. / Draw, Draw, Draw." <br> &emsp;&emsp;&emsp; <i>-by Frank Thomas</i> 
+ 3.  "Silent gratitude isn't much use to anyone." <br> &emsp;&emsp;&emsp; <i>-by Gladys Bronwyn Stern</i> 
 
- 4.  "Be discreet in all things, and so render it unnecessary to be mysterious about any." <br> &emsp;&emsp;&emsp; <i>-by Arthur Wellesley</i> 
+ 4.  "The best way to realize the pleasure of feeling rich is to live in a smaller house than your means would entitle you to have." <br> &emsp;&emsp;&emsp; <i>-by Edward Clarke</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
