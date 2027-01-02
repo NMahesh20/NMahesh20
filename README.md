@@ -42,13 +42,13 @@ You can ping me at any of the socials that you find at this page. I am not super
 *It changes every day*
 
 <!-- BLOG-POST-LIST:START -->
- 1.  "You don’t have to live your life so that your life is suitable for small talk. Life can be lived in ways that circumnavigate a myriad of colors and landscapes." <br> &emsp;&emsp;&emsp; <i>-by Cherie Ve Ard</i> 
+ 1.  "The dead are not in the past, not really, because you carry them around with you." <br> &emsp;&emsp;&emsp; <i>-by John Green</i> 
 
- 2.  "We have been told we cannot do this by a chorus of cynics. They will only grow louder and more dissonant in the weeks to come. We've been asked to pause for a reality check; we've been warned against offering the people of this nation false hope. But in the unlikely story that is America, there has never been anything false about hope." <br> &emsp;&emsp;&emsp; <i>-by Barack Obama</i> 
+ 2.  "I admit it's tempting to wish for the perfect boss, or the perfect parent, or the perfect outfit, but maybe the best any of us can do is not quit. Play the hand we've been given and accessorize the outfit we've got." <br> &emsp;&emsp;&emsp; <i>-by Allan Heinberg</i> 
 
- 3.  "Habit is necessary; it is the habit of having habits, of turning a trail into a rut, that must be incessantly fought against if one is to remain alive." <br> &emsp;&emsp;&emsp; <i>-by Edith Wharton</i> 
+ 3.  "One must desire something to be alive." <br> &emsp;&emsp;&emsp; <i>-by Margaret Deland</i> 
 
- 4.  "Love is the reason for it all." <br> &emsp;&emsp;&emsp; <i>-by Dorothy Fields</i> 
+ 4.  "A little Madness in the Spring Is wholesome even for the King." <br> &emsp;&emsp;&emsp; <i>-by Emily Dickinson</i> 
 <!-- BLOG-POST-LIST:END -->
 Fetched from <a href="http://quotationspage.com"> The Quotations Page</a>.
 <!-- The above quotes are fetched from " http://quotationspage.com " and the github action used was gautamkrishnar/blog-post-workflow@master -->
